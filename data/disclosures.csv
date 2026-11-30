@@ -1,4 +1,5 @@
 disclosure_id,disclosed_at,code,name,title,kind,is_correction,direction,metric,change_pct,period,xbrl_changes,pdf_url,xbrl_url,exchange,fetched_at
+140120261130588682,2026-11-30T18:00,146A,コロンビア・ワークス,業績予想の修正に関するお知らせ,forecast_revision,False,up,OperatingIncome,13.1,CurrentYearDuration,"{""NetSales"": -17.6, ""OperatingIncome"": 13.1, ""OrdinaryIncome"": 12.7, ""ProfitAttributableToOwnersOfParent"": 12.3}",https://www.release.tdnet.info/inbs/140120261130588682.pdf,https://www.release.tdnet.info/inbs/091220261130588682.zip,東,2026-11-30T18:00
 140120261130588949,2026-11-30T17:30,6196,ストライクＧ,個別業績の前期実績値との差異に関するお知らせ,actual_vs_forecast,False,,,,,,https://www.release.tdnet.info/inbs/140120261130588949.pdf,,東,2026-11-30T17:30
 140120261130588295,2026-11-30T17:00,4242,タカギセイコー,2027年３月期　第２四半期（中間期）決算説明会資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261130588295.pdf,,東,2026-11-30T17:00
 140120261127587324,2026-11-30T17:00,3423,エスイー,2027年３月期　第２四半期（中間期）決算説明資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261127587324.pdf,,東,2026-11-30T17:00
