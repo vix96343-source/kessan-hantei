@@ -1,4 +1,6 @@
 disclosure_id,code,disclosed_at,n_q,period_end,revised,sales_ytd_yoy,sales_ytd_yoy_ly,accel,margin,margin_delta,op_ytd_yoy,sales_q,op_q,sales_qoq,op_qoq,sales_qoq_ly,conservatism,progress,recruit,kioxia,rorze_b,types,status,computed_at
+140120261130588684,3031,2026-11-30T15:30,2,2026-10-31,False,14.93,2.7,12.23,8.91,-9.4,-44.08,,,,,,0.67,53.5,False,False,False,,ok,2026-11-30T15:30
+140120261126586801,4369,2026-11-30T15:30,3,2026-10-31,False,23.64,37.4,-13.76,24.66,-0.66,20.41,,,,,,1.21,73.72,False,False,False,,ok,2026-11-30T15:30
 140120261119583279,3329,2026-11-30T14:20,2,2026-10-31,True,4.31,3.8,0.51,6.88,1.01,22.19,,,,,,0.79,44.57,False,False,False,,ok,2026-11-30T14:20
 140120261126586818,7488,2026-11-27T15:00,2,2026-10-20,True,5.21,3.1,2.11,19.92,-0.37,3.29,,,,,,1.02,50.0,False,False,False,,ok,2026-11-27T15:00
 140120261126586465,2590,2026-11-26T15:30,3,2026-10-20,False,-1.4,2.7,-4.1,6.15,3.32,114.78,,,,,,,91.11,False,False,False,,ok,2026-11-26T15:30
