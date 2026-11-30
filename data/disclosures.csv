@@ -1,4 +1,10 @@
 disclosure_id,disclosed_at,code,name,title,kind,is_correction,direction,metric,change_pct,period,xbrl_changes,pdf_url,xbrl_url,exchange,fetched_at
+140120261130589008,2026-11-30T16:30,5133,テリロジーＨＤ,2027年３月期 第２四半期（中間期）決算説明会資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261130589008.pdf,,東,2026-11-30T16:30
+140120261130588802,2026-11-30T16:30,7865,ピープル,ピープル株式会社 2027年1月期10月度 月次業績ハイライト,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261130588802.pdf,,東,2026-11-30T16:30
+140120261130588778,2026-11-30T16:30,7865,ピープル,配当予想の修正（無配）に関するお知らせ,dividend_revision,False,down,,,,,https://www.release.tdnet.info/inbs/140120261130588778.pdf,,東,2026-11-30T16:30
+140120261130588762,2026-11-30T16:30,7865,ピープル,2027年１月期第３四半期決算短信〔日本基準〕（非連結）,earnings_report,False,,,,,,https://www.release.tdnet.info/inbs/140120261130588762.pdf,https://www.release.tdnet.info/inbs/081220261130588762.zip,東,2026-11-30T16:30
+140120261130588754,2026-11-30T16:30,8887,シーラＨＤ,配当予想の修正（増配）に関するお知らせ,dividend_revision,False,up,,,,,https://www.release.tdnet.info/inbs/140120261130588754.pdf,https://www.release.tdnet.info/inbs/091220261130588754.zip,東,2026-11-30T16:30
+140120261126586863,2026-11-30T16:30,6111,旭精機,特別利益（投資有価証券売却益）の計上及び業績予想の修正に関するお知らせ,forecast_revision,False,,,,,,https://www.release.tdnet.info/inbs/140120261126586863.pdf,,名,2026-11-30T16:30
 140120261130588448,2026-11-30T16:00,7176,Ｐ－シンプレクスＦＨ,2027年３月期 中間決算短信〔日本基準〕（連結）,earnings_report,False,,,,,,https://www.release.tdnet.info/inbs/140120261130588448.pdf,,東,2026-11-30T16:00
 140120261130588217,2026-11-30T16:00,4059,まぐまぐ,2026年９月期　決算説明資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261130588217.pdf,,東福,2026-11-30T16:00
 140120261130588202,2026-11-30T16:00,3628,Ｇ－データＨＲ,営業外費用の計上および連結業績予想の修正に関するお知らせ,forecast_revision,False,flat,OperatingIncome,0.0,CurrentYearDuration,"{""NetSales"": 0.0, ""OperatingIncome"": 0.0, ""OrdinaryIncome"": -90.8, ""ProfitAttributableToOwnersOfParent"": -90.4}",https://www.release.tdnet.info/inbs/140120261130588202.pdf,https://www.release.tdnet.info/inbs/091220261130588202.zip,東,2026-11-30T16:00
