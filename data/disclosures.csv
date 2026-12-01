@@ -1,4 +1,5 @@
 disclosure_id,disclosed_at,code,name,title,kind,is_correction,direction,metric,change_pct,period,xbrl_changes,pdf_url,xbrl_url,exchange,fetched_at
+140120261130588879,2026-12-01T13:30,8714,池田泉州,2026年度上期 決算説明会（池田泉州ホールディングス 経営戦略について）,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261130588879.pdf,,東,2026-12-01T13:30
 140120261201589812,2026-12-01T13:00,147A,Ｇ－ソラコム,IRに関するよくあるご質問とご回答（通期業績予想の修正と下期の見通しについて）,forecast_revision,False,,,,,,https://www.release.tdnet.info/inbs/140120261201589812.pdf,,東,2026-12-01T13:00
 140120261127587468,2026-12-01T11:30,3261,Ｇ－グラン,2026年12月期連結業績予想の修正に関するお知らせ,forecast_revision,False,up,OperatingIncome,126.7,CurrentYearDuration,"{""NetSales"": 0.0, ""OperatingIncome"": 126.7, ""OrdinaryIncome"": 166.7, ""ProfitAttributableToOwnersOfParent"": 187.5}",https://www.release.tdnet.info/inbs/140120261127587468.pdf,https://www.release.tdnet.info/inbs/091220261127587468.zip,東福,2026-12-01T11:30
 140120261130589178,2026-11-30T19:15,7630,壱番屋,2027年２月期の期末配当予想の修正（無配）及び株主優待制度の廃止に関するお知らせ,dividend_revision,False,down,,,,,https://www.release.tdnet.info/inbs/140120261130589178.pdf,,東名,2026-11-30T19:15
