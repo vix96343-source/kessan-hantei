@@ -1,5 +1,5 @@
 {
-  "base_rate": 0.4382,
+  "base_rate": 0.4385,
   "buckets": {
     "div_down": {
       "mean_ret_pct": 7.78,
@@ -7,9 +7,9 @@
       "wins": 23
     },
     "div_other": {
-      "mean_ret_pct": 1.05,
-      "n": 137,
-      "wins": 75
+      "mean_ret_pct": 1.09,
+      "n": 138,
+      "wins": 76
     },
     "div_up": {
       "mean_ret_pct": 2.81,
@@ -57,9 +57,9 @@
       "wins": 8
     },
     "rev_unknown": {
-      "mean_ret_pct": 0.16,
-      "n": 659,
-      "wins": 290
+      "mean_ret_pct": 0.19,
+      "n": 661,
+      "wins": 292
     },
     "rev_up": {
       "mean_ret_pct": 3.32,
@@ -77,7 +77,7 @@
       "wins": 49
     }
   },
-  "n": 5342,
+  "n": 5345,
   "types": {
     "①": {
       "mean_ret_pct": -0.02,
