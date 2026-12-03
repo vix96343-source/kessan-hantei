@@ -1,4 +1,5 @@
 disclosure_id,disclosed_at,code,name,title,kind,is_correction,direction,metric,change_pct,period,xbrl_changes,pdf_url,xbrl_url,exchange,fetched_at
+140120261203591500,2026-12-04T08:59,1719,安藤ハザマ,2027年３月期 通期業績予想の修正に関するお知らせ,forecast_revision,False,down,OperatingIncome,-42.6,CurrentYearDuration,"{""NetSales"": -2.5, ""OperatingIncome"": -42.6, ""OrdinaryIncome"": -41.2, ""ProfitAttributableToOwnersOfParent"": 2.6}",https://www.release.tdnet.info/inbs/140120261203591500.pdf,https://www.release.tdnet.info/inbs/091220261203591500.zip,東,2026-12-04T08:59
 140120261203591516,2026-12-04T08:50,6306,日工,2027年3月期 第2四半期 決算説明会資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261203591516.pdf,,東,2026-12-04T08:50
 140120261203591515,2026-12-04T08:30,2183,リニカル,2027年3月期 第2四半期決算 決算説明会資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261203591515.pdf,,東,2026-12-04T08:30
 140120261203591198,2026-12-03T17:00,7699,Ｇ－ＯＰＳ,2027年３月期第２四半期（中間期） 決算説明会資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261203591198.pdf,,東,2026-12-03T17:00
