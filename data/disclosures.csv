@@ -1,4 +1,5 @@
 disclosure_id,disclosed_at,code,name,title,kind,is_correction,direction,metric,change_pct,period,xbrl_changes,pdf_url,xbrl_url,exchange,fetched_at
+140120261204592095,2026-12-04T17:00,514A,Ｐ－孫の手,特別利益（受取保険金）の計上および2027年3月期 通期業績予想の修正に関するお知らせ,forecast_revision,False,,,,,,https://www.release.tdnet.info/inbs/140120261204592095.pdf,,東,2026-12-04T17:00
 140120261201590307,2026-12-04T16:30,9069,センコーグループＨＤ,（訂正）「2027年３月期中間期の特別利益計上、業績予想との差異・修正及び中間配当・期末配当予想の増配に関するお知らせ」の一部訂正について,forecast_dividend_revision,True,up,,,,,https://www.release.tdnet.info/inbs/140120261201590307.pdf,,東,2026-12-04T16:30
 140120261204592068,2026-12-04T16:00,6898,トミタ電機,業績予想の修正に関するお知らせ,forecast_revision,False,up,OperatingIncome,70.8,CurrentYearDuration,"{""NetSales"": 8.9, ""OperatingIncome"": 70.8, ""OrdinaryIncome"": 116.4, ""ProfitAttributableToOwnersOfParent"": 149.9}",https://www.release.tdnet.info/inbs/140120261204592068.pdf,https://www.release.tdnet.info/inbs/091220261204592068.zip,東,2026-12-04T16:00
 140120261203591600,2026-12-04T16:00,5142,アキレス,2027年3月期 第2四半期（中間期）決算説明会資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261203591600.pdf,,東,2026-12-04T16:00
