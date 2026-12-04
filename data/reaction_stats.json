@@ -1,5 +1,5 @@
 {
-  "base_rate": 0.4385,
+  "base_rate": 0.4392,
   "buckets": {
     "div_down": {
       "mean_ret_pct": 7.78,
@@ -13,8 +13,8 @@
     },
     "div_up": {
       "mean_ret_pct": 2.81,
-      "n": 133,
-      "wins": 91
+      "n": 134,
+      "wins": 92
     },
     "earnings_nodata": {
       "mean_ret_pct": 1.04,
@@ -22,19 +22,19 @@
       "wins": 10
     },
     "earnings_t0": {
-      "mean_ret_pct": -1.02,
-      "n": 2309,
-      "wins": 820
+      "mean_ret_pct": -1.01,
+      "n": 2313,
+      "wins": 822
     },
     "earnings_t1": {
       "mean_ret_pct": 0.05,
-      "n": 1109,
-      "wins": 522
+      "n": 1110,
+      "wins": 523
     },
     "earnings_t2": {
-      "mean_ret_pct": -0.57,
-      "n": 334,
-      "wins": 154
+      "mean_ret_pct": -0.56,
+      "n": 335,
+      "wins": 155
     },
     "forecast_initial": {
       "mean_ret_pct": 0.94,
@@ -47,8 +47,8 @@
       "wins": 0
     },
     "rev_down_large": {
-      "mean_ret_pct": -2.87,
-      "n": 106,
+      "mean_ret_pct": -2.86,
+      "n": 107,
       "wins": 26
     },
     "rev_down_small": {
@@ -57,9 +57,9 @@
       "wins": 8
     },
     "rev_unknown": {
-      "mean_ret_pct": 0.19,
-      "n": 661,
-      "wins": 292
+      "mean_ret_pct": 0.22,
+      "n": 664,
+      "wins": 295
     },
     "rev_up": {
       "mean_ret_pct": 3.32,
@@ -67,9 +67,9 @@
       "wins": 76
     },
     "rev_up_large": {
-      "mean_ret_pct": 3.65,
-      "n": 237,
-      "wins": 177
+      "mean_ret_pct": 3.66,
+      "n": 238,
+      "wins": 178
     },
     "rev_up_small": {
       "mean_ret_pct": 1.28,
@@ -77,12 +77,12 @@
       "wins": 49
     }
   },
-  "n": 5345,
+  "n": 5357,
   "types": {
     "①": {
-      "mean_ret_pct": -0.02,
-      "n": 1139,
-      "wins": 544
+      "mean_ret_pct": -0.01,
+      "n": 1141,
+      "wins": 546
     },
     "②": {
       "mean_ret_pct": 5.73,
@@ -90,9 +90,9 @@
       "wins": 1
     },
     "③": {
-      "mean_ret_pct": -0.49,
-      "n": 637,
-      "wins": 285
+      "mean_ret_pct": -0.48,
+      "n": 638,
+      "wins": 286
     }
   }
 }
