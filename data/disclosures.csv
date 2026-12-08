@@ -1,4 +1,6 @@
 disclosure_id,disclosed_at,code,name,title,kind,is_correction,direction,metric,change_pct,period,xbrl_changes,pdf_url,xbrl_url,exchange,fetched_at
+140120261208593239,2026-12-08T15:00,8101,ＧＳＩクレオス,2027年3月期 第2四半期（中間期）決算説明会,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261208593239.pdf,,東,2026-12-08T15:00
+140120261204592178,2026-12-08T15:00,3071,ストリーム,2027年１月期第３四半期決算短信〔日本基準〕(連結),earnings_report,False,,,,,,https://www.release.tdnet.info/inbs/140120261204592178.pdf,https://www.release.tdnet.info/inbs/081220261204592178.zip,東,2026-12-08T15:00
 140120261208593120,2026-12-08T14:30,4238,ミライアル,2027年１月期 第3四半期 決算説明資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261208593120.pdf,,東,2026-12-08T14:30
 140120261208593109,2026-12-08T14:30,4238,ミライアル,2027年１月期  第３四半期決算短信〔日本基準〕（連結）,earnings_report,False,,,,,,https://www.release.tdnet.info/inbs/140120261208593109.pdf,https://www.release.tdnet.info/inbs/081220261208593109.zip,東,2026-12-08T14:30
 140120261208593147,2026-12-08T14:00,4234,サンエー化研,第118期（2027年3月期）中間決算説明会資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261208593147.pdf,,東,2026-12-08T14:00
