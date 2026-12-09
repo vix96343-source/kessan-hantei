@@ -1,4 +1,5 @@
 disclosure_id,disclosed_at,code,name,title,kind,is_correction,direction,metric,change_pct,period,xbrl_changes,pdf_url,xbrl_url,exchange,fetched_at
+140120261209593844,2026-12-09T14:30,6167,冨士ダイス,（訂正）「2027年３月期第２四半期（中間期）連結業績予想と実績との差異及び通期連結業績予想の修正に関するお知らせ」の一部訂正について,forecast_revision,True,,,,,,https://www.release.tdnet.info/inbs/140120261209593844.pdf,,東,2026-12-09T14:30
 140120261209593537,2026-12-09T10:00,3948,光ビジネス,2026年12月期通期業績予想の修正に関するお知らせ,forecast_revision,False,down,OperatingIncome,-46.2,CurrentYearDuration,"{""NetIncome"": -25.0, ""NetSales"": -2.3, ""OperatingIncome"": -46.2, ""OrdinaryIncome"": -37.9}",https://www.release.tdnet.info/inbs/140120261209593537.pdf,https://www.release.tdnet.info/inbs/091220261209593537.zip,東,2026-12-09T10:00
 140120261208593481,2026-12-09T10:00,6493,ＮＩＴＴＡＮ,2027年3月期第2四半期（中間期）決算説明会資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261208593481.pdf,,東,2026-12-09T10:00
 140120261209592893,2026-12-09T08:30,656A,Ｇ－オルガナイズ,2026年9月期 決算説明資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261209592893.pdf,,東,2026-12-09T08:30
