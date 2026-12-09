@@ -1,4 +1,9 @@
 disclosure_id,disclosed_at,code,name,title,kind,is_correction,direction,metric,change_pct,period,xbrl_changes,pdf_url,xbrl_url,exchange,fetched_at
+140120261209593905,2026-12-09T16:00,2751,テンポスＨＤ,2027年４月期第２四半期 会社説明資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261209593905.pdf,,東,2026-12-09T16:00
+140120261209593770,2026-12-09T16:00,5132,Ｇ－ｐｌｕｓｚｅｒｏ,2026年10月期決算短信〔日本基準〕(非連結),earnings_report,False,,,,,,https://www.release.tdnet.info/inbs/140120261209593770.pdf,https://www.release.tdnet.info/inbs/081220261209593770.zip,東,2026-12-09T16:00
+140120261209593764,2026-12-09T16:00,5132,Ｇ－ｐｌｕｓｚｅｒｏ,2026年10月期通期 決算説明資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261209593764.pdf,,東,2026-12-09T16:00
+140120261209593742,2026-12-09T16:00,2751,テンポスＨＤ,2027年４月期中間期連結業績予想値と実績との差異及び通期連結業績予想の修正に関するお知らせ,forecast_revision,False,,,,,,https://www.release.tdnet.info/inbs/140120261209593742.pdf,,東,2026-12-09T16:00
+140120261209593693,2026-12-09T16:00,2751,テンポスＨＤ,2027年４月期第２四半期（中間期）決算短信〔日本基準〕(連結),earnings_report,False,,,,,,https://www.release.tdnet.info/inbs/140120261209593693.pdf,https://www.release.tdnet.info/inbs/081220261209593693.zip,東,2026-12-09T16:00
 140120261209593798,2026-12-09T15:30,4599,Ｇ－ステムリム,2027年７月期 第１四半期決算短信〔日本基準〕（非連結）,earnings_report,False,,,,,,https://www.release.tdnet.info/inbs/140120261209593798.pdf,https://www.release.tdnet.info/inbs/081220261209593798.zip,東,2026-12-09T15:30
 140120261209593718,2026-12-09T15:30,5032,ＡＮＹＣＯＬＯＲ,通期業績予想の修正および配当予想の修正に関するお知らせ,forecast_dividend_revision,False,,,,,,https://www.release.tdnet.info/inbs/140120261209593718.pdf,,東,2026-12-09T15:30
 140120261209593710,2026-12-09T15:30,5032,ＡＮＹＣＯＬＯＲ,2027年４月期 第２四半期決算説明資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261209593710.pdf,,東,2026-12-09T15:30
