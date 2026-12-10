@@ -1,4 +1,6 @@
 disclosure_id,disclosed_at,code,name,title,kind,is_correction,direction,metric,change_pct,period,xbrl_changes,pdf_url,xbrl_url,exchange,fetched_at
+140120261210594470,2026-12-10T14:00,2163,アルトナー,2027年１月期　第３四半期決算短信補足説明資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261210594470.pdf,,東,2026-12-10T14:00
+140120261126586774,2026-12-10T14:00,2163,アルトナー,2027年１月期　第３四半期決算短信〔日本基準〕（連結）,earnings_report,False,,,,,,https://www.release.tdnet.info/inbs/140120261126586774.pdf,https://www.release.tdnet.info/inbs/081220261126586774.zip,東,2026-12-10T14:00
 140120261209594083,2026-12-10T13:30,2929,ファーマフーズ,2027年７月期 第１四半期 決算補足説明資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261209594083.pdf,,東,2026-12-10T13:30
 140120261209594079,2026-12-10T13:30,2929,ファーマフーズ,2027年７月期 第１四半期決算短信〔日本基準〕（連結）,earnings_report,False,,,,,,https://www.release.tdnet.info/inbs/140120261209594079.pdf,https://www.release.tdnet.info/inbs/081220261209594079.zip,東,2026-12-10T13:30
 140120261210594409,2026-12-10T12:30,6577,Ｇ－ベストワンドット,2027年７月期第１四半期決算説明資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261210594409.pdf,,東,2026-12-10T12:30
