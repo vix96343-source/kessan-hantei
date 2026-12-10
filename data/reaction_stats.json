@@ -1,5 +1,5 @@
 {
-  "base_rate": 0.4387,
+  "base_rate": 0.4402,
   "buckets": {
     "div_down": {
       "mean_ret_pct": 7.78,
@@ -7,14 +7,14 @@
       "wins": 23
     },
     "div_other": {
-      "mean_ret_pct": 1.09,
-      "n": 139,
-      "wins": 77
+      "mean_ret_pct": 1.16,
+      "n": 140,
+      "wins": 78
     },
     "div_up": {
-      "mean_ret_pct": 2.76,
-      "n": 136,
-      "wins": 93
+      "mean_ret_pct": 2.78,
+      "n": 137,
+      "wins": 94
     },
     "earnings_nodata": {
       "mean_ret_pct": 0.85,
@@ -23,13 +23,13 @@
     },
     "earnings_t0": {
       "mean_ret_pct": -1.01,
-      "n": 2323,
-      "wins": 825
+      "n": 2333,
+      "wins": 832
     },
     "earnings_t1": {
-      "mean_ret_pct": 0.04,
-      "n": 1117,
-      "wins": 525
+      "mean_ret_pct": 0.06,
+      "n": 1120,
+      "wins": 528
     },
     "earnings_t2": {
       "mean_ret_pct": -0.58,
@@ -57,19 +57,19 @@
       "wins": 10
     },
     "rev_unknown": {
-      "mean_ret_pct": 0.22,
-      "n": 668,
-      "wins": 296
+      "mean_ret_pct": 0.26,
+      "n": 672,
+      "wins": 299
     },
     "rev_up": {
-      "mean_ret_pct": 3.14,
-      "n": 114,
-      "wins": 76
+      "mean_ret_pct": 3.12,
+      "n": 115,
+      "wins": 77
     },
     "rev_up_large": {
       "mean_ret_pct": 3.65,
-      "n": 240,
-      "wins": 180
+      "n": 241,
+      "wins": 181
     },
     "rev_up_small": {
       "mean_ret_pct": 1.28,
@@ -77,12 +77,12 @@
       "wins": 49
     }
   },
-  "n": 5393,
+  "n": 5414,
   "types": {
     "①": {
       "mean_ret_pct": -0.02,
-      "n": 1146,
-      "wins": 547
+      "n": 1147,
+      "wins": 548
     },
     "②": {
       "mean_ret_pct": 5.73,
@@ -90,9 +90,9 @@
       "wins": 1
     },
     "③": {
-      "mean_ret_pct": -0.49,
-      "n": 642,
-      "wins": 287
+      "mean_ret_pct": -0.48,
+      "n": 644,
+      "wins": 289
     }
   }
 }
