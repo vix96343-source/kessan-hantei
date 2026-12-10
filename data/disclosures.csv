@@ -1,4 +1,5 @@
 disclosure_id,disclosed_at,code,name,title,kind,is_correction,direction,metric,change_pct,period,xbrl_changes,pdf_url,xbrl_url,exchange,fetched_at
+140120261209594075,2026-12-10T11:30,3953,大村紙業,配当予想の修正（記念配当）に関するお知らせ,dividend_revision,False,,,,,,https://www.release.tdnet.info/inbs/140120261209594075.pdf,https://www.release.tdnet.info/inbs/091220261209594075.zip,東,2026-12-10T11:30
 140120261208593506,2026-12-09T17:30,7804,ビーアンドピー,2026年10月期 決算説明資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261208593506.pdf,,東,2026-12-09T17:30
 140120261209593920,2026-12-09T16:45,4387,Ｇ－ＺＵＵ,業績予想の修正に関するお知らせ,forecast_revision,False,up,OperatingIncome,88.7,CurrentYearDuration,"{""NetSales"": -5.1, ""OperatingIncome"": 88.7, ""OrdinaryIncome"": 25.0, ""ProfitAttributableToOwnersOfParent"": 3600.0}",https://www.release.tdnet.info/inbs/140120261209593920.pdf,https://www.release.tdnet.info/inbs/091220261209593920.zip,東,2026-12-09T16:45
 140120261209593905,2026-12-09T16:00,2751,テンポスＨＤ,2027年４月期第２四半期 会社説明資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261209593905.pdf,,東,2026-12-09T16:00
