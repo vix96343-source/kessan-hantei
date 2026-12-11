@@ -1,4 +1,11 @@
 disclosure_id,disclosed_at,code,name,title,kind,is_correction,direction,metric,change_pct,period,xbrl_changes,pdf_url,xbrl_url,exchange,fetched_at
+140120261211595375,2026-12-11T15:00,9366,サンリツ,2027年3月期第2四半期決算説明会資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261211595375.pdf,,東,2026-12-11T15:00
+140120261211595172,2026-12-11T15:00,3903,ｇｕｍｉ,2027年４月期 第２四半期（中間期）決算短信〔日本基準〕（連結）,earnings_report,False,,,,,,https://www.release.tdnet.info/inbs/140120261211595172.pdf,https://www.release.tdnet.info/inbs/081220261211595172.zip,東,2026-12-11T15:00
+140120261211595113,2026-12-11T15:00,3903,ｇｕｍｉ,2027年４月期第２四半期決算説明資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261211595113.pdf,,東,2026-12-11T15:00
+140120261210594816,2026-12-11T15:00,4996,クミアイ化,決算補足説明資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261210594816.pdf,,東,2026-12-11T15:00
+140120261210594812,2026-12-11T15:00,4996,クミアイ化,2026年10月期決算短信〔日本基準〕(連結),earnings_report,False,,,,,,https://www.release.tdnet.info/inbs/140120261210594812.pdf,https://www.release.tdnet.info/inbs/081220261210594812.zip,東,2026-12-11T15:00
+140120261210594780,2026-12-11T15:00,391A,山忠,2027年4月期_第2四半期決算説明資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261210594780.pdf,,名,2026-12-11T15:00
+140120261209593989,2026-12-11T15:00,391A,山忠,2027年4月期_第2四半期決算短信,earnings_report,False,,,,,,https://www.release.tdnet.info/inbs/140120261209593989.pdf,https://www.release.tdnet.info/inbs/081220261209593989.zip,名,2026-12-11T15:00
 140120261211595314,2026-12-11T14:00,2991,ランドネット,2027年７月期　第１四半期決算短信〔日本基準〕(連結),earnings_report,False,,,,,,https://www.release.tdnet.info/inbs/140120261211595314.pdf,https://www.release.tdnet.info/inbs/081220261211595314.zip,東,2026-12-11T14:00
 140120261211595284,2026-12-11T14:00,2991,ランドネット,2027年７月期　第１四半期決算説明資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261211595284.pdf,,東,2026-12-11T14:00
 140120261211594974,2026-12-11T14:00,6336,石井表記,2027年１月期 第３四半期決算短信〔日本基準〕（連結）,earnings_report,False,,,,,,https://www.release.tdnet.info/inbs/140120261211594974.pdf,https://www.release.tdnet.info/inbs/081220261211594974.zip,東,2026-12-11T14:00
