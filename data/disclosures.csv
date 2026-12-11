@@ -1,4 +1,9 @@
 disclosure_id,disclosed_at,code,name,title,kind,is_correction,direction,metric,change_pct,period,xbrl_changes,pdf_url,xbrl_url,exchange,fetched_at
+140120261211595102,2026-12-11T11:30,9556,Ｇ－ＩＮＴＬＯＯＰ,2027年７月期 第１四半期決算短信［日本基準］（連結）,earnings_report,False,,,,,,https://www.release.tdnet.info/inbs/140120261211595102.pdf,https://www.release.tdnet.info/inbs/081220261211595102.zip,東,2026-12-11T11:30
+140120261210594864,2026-12-11T11:30,7279,ハイレックス,2026年10月期 通期決算説明資料（IR資料）,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261210594864.pdf,,東,2026-12-11T11:30
+140120261210594698,2026-12-11T11:30,7279,ハイレックス,個別業績と前期実績との差異に関するお知らせ,actual_vs_forecast,False,,,,,,https://www.release.tdnet.info/inbs/140120261210594698.pdf,,東,2026-12-11T11:30
+140120261210594635,2026-12-11T11:30,9556,Ｇ－ＩＮＴＬＯＯＰ,FY27/7 Q1 第１四半期決算説明資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261210594635.pdf,,東,2026-12-11T11:30
+140120261210594453,2026-12-11T11:30,7279,ハイレックス,2026年10月期 決算短信〔日本基準〕（連結）,earnings_report,False,,,,,,https://www.release.tdnet.info/inbs/140120261210594453.pdf,https://www.release.tdnet.info/inbs/081220261210594453.zip,東,2026-12-11T11:30
 140120261210594717,2026-12-11T11:00,6420,ガリレイ,2027年3月期中間決算説明資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261210594717.pdf,,東,2026-12-11T11:00
 140120261210594592,2026-12-10T16:00,1433,ベステラ,2027年１月期 第３四半期 決算説明資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261210594592.pdf,,東,2026-12-10T16:00
 140120261210594589,2026-12-10T16:00,1433,ベステラ,2027年１月期 第３四半期決算短信〔日本基準〕(連結),earnings_report,False,,,,,,https://www.release.tdnet.info/inbs/140120261210594589.pdf,https://www.release.tdnet.info/inbs/081220261210594589.zip,東,2026-12-10T16:00
