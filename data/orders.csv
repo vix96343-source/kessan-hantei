@@ -1,4 +1,7 @@
 disclosure_id,code,disclosed_at,n_q,period_end,status,data
+140120261211595314,2991,2026-12-11T14:00,1,2026-10-31,none,
+140120261211594974,6336,2026-12-11T14:00,3,2026-10-31,none,
+140120261209593664,211A,2026-12-11T14:00,1,2026-10-31,ok,"{""total"": {""name"": ""合計"", ""orders"": null, ""orders_yoy"": null, ""backlog"": null, ""backlog_yoy"": null, ""backlog_fy"": null}, ""segments"": [{""name"": ""建設事業"", ""orders"": null, ""orders_yoy"": null, ""backlog"": 2145000000.0, ""backlog_yoy"": null, ""backlog_fy"": null}], ""src"": ""narrative""}"
 140120261211594929,3419,2026-12-11T13:30,4,2026-10-31,none,
 140120261211595032,3657,2026-12-11T13:00,3,2026-10-31,none,
 140120261209594040,3930,2026-12-11T12:00,1,2026-10-31,none,
