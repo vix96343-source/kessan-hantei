@@ -1,4 +1,5 @@
 disclosure_id,disclosed_at,code,name,title,kind,is_correction,direction,metric,change_pct,period,xbrl_changes,pdf_url,xbrl_url,exchange,fetched_at
+140120261211595196,2026-12-11T15:31,5250,ＧＭＯプライム,通期業績予想の修正に関するお知らせ,forecast_revision,False,up,OperatingIncome,59.4,CurrentYearDuration,"{""NetSales"": -5.6, ""OperatingIncome"": 59.4, ""OrdinaryIncome"": 63.5, ""ProfitAttributableToOwnersOfParent"": 67.3}",https://www.release.tdnet.info/inbs/140120261211595196.pdf,https://www.release.tdnet.info/inbs/091220261211595196.zip,東,2026-12-11T15:31
 140120261211595440,2026-12-11T15:30,9236,Ｇ－ジャパンＭ＆Ａ,2026年10月期通期決算説明資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261211595440.pdf,,東,2026-12-11T15:30
 140120261211595415,2026-12-11T15:30,6656,ＩＮＳＰＥＣ,2027年４月期  第２四半期（中間期）決算短信〔日本基準〕（非連結）,earnings_report,False,,,,,,https://www.release.tdnet.info/inbs/140120261211595415.pdf,https://www.release.tdnet.info/inbs/081220261211595415.zip,東,2026-12-11T15:30
 140120261211595363,2026-12-11T15:30,446A,ノースサンド,2027年１月期第３四半期決算説明会資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261211595363.pdf,,東,2026-12-11T15:30
