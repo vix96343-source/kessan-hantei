@@ -1,4 +1,9 @@
 disclosure_id,disclosed_at,code,name,title,kind,is_correction,direction,metric,change_pct,period,xbrl_changes,pdf_url,xbrl_url,exchange,fetched_at
+140120261211595491,2026-12-11T16:30,5572,Ｇ－リッジアイ,2027年７月期　第１四半期決算説明資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261211595491.pdf,,東,2026-12-11T16:30
+140120261211595483,2026-12-11T16:30,5572,Ｇ－リッジアイ,2027年７月期第２四半期（中間期）及び通期連結業績予想の修正に関するお知らせ,forecast_revision,False,,,,,,https://www.release.tdnet.info/inbs/140120261211595483.pdf,,東,2026-12-11T16:30
+140120261211595478,2026-12-11T16:30,5572,Ｇ－リッジアイ,2027年７月期　第１四半期決算短信〔日本基準〕(連結),earnings_report,False,,,,,,https://www.release.tdnet.info/inbs/140120261211595478.pdf,https://www.release.tdnet.info/inbs/081220261211595478.zip,東,2026-12-11T16:30
+140120261211594904,2026-12-11T16:30,462A,Ｇ－ファンディーノ,2026年10月期 決算説明資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261211594904.pdf,,東,2026-12-11T16:30
+140120261211594903,2026-12-11T16:30,462A,Ｇ－ファンディーノ,2026年10月期 決算短信〔日本基準〕（連結）,earnings_report,False,,,,,,https://www.release.tdnet.info/inbs/140120261211594903.pdf,https://www.release.tdnet.info/inbs/081220261211594903.zip,東,2026-12-11T16:30
 140120261211595492,2026-12-11T16:00,218A,Ｇ－リベラウェア,2027年7月期第1四半期決算説明資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261211595492.pdf,,東,2026-12-11T16:00
 140120261211595486,2026-12-11T16:00,186A,Ｇ－アストロスケール,2027年4月期 第2四半期（中間期）決算短信〔IFRS〕(連結),earnings_report,False,,,,,,https://www.release.tdnet.info/inbs/140120261211595486.pdf,https://www.release.tdnet.info/inbs/081220261211595486.zip,東,2026-12-11T16:00
 140120261211595484,2026-12-11T16:00,218A,Ｇ－リベラウェア,2027年7月期 第1四半期決算短信〔日本基準〕(連結),earnings_report,False,,,,,,https://www.release.tdnet.info/inbs/140120261211595484.pdf,https://www.release.tdnet.info/inbs/081220261211595484.zip,東,2026-12-11T16:00
