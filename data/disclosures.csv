@@ -1,4 +1,5 @@
 disclosure_id,disclosed_at,code,name,title,kind,is_correction,direction,metric,change_pct,period,xbrl_changes,pdf_url,xbrl_url,exchange,fetched_at
+140120261214595918,2026-12-14T13:00,2294,柿安本店,2027年4月期第2四半期 決算説明会資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261214595918.pdf,,東,2026-12-14T13:00
 140120261211595158,2026-12-14T12:00,3921,ネオジャパン,2027年１月期第３四半期決算説明資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261211595158.pdf,,東,2026-12-14T12:00
 140120261211595070,2026-12-14T12:00,3921,ネオジャパン,2027年１月期第３四半期決算短信〔日本基準〕(連結),earnings_report,False,,,,,,https://www.release.tdnet.info/inbs/140120261211595070.pdf,https://www.release.tdnet.info/inbs/081220261211595070.zip,東,2026-12-14T12:00
 140120261210594828,2026-12-14T11:30,622A,テクノクラフト,2026年9月期通期決算説明資料_個人投資家向け,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261210594828.pdf,,東,2026-12-14T11:30
