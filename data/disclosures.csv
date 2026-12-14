@@ -1,4 +1,7 @@
 disclosure_id,disclosed_at,code,name,title,kind,is_correction,direction,metric,change_pct,period,xbrl_changes,pdf_url,xbrl_url,exchange,fetched_at
+140120261214596351,2026-12-14T17:00,7095,ＭａｃｂｅｅＰ,2027年4月期 第2四半期 決算説明資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261214596351.pdf,,東,2026-12-14T17:00
+140120261214596345,2026-12-14T17:00,7095,ＭａｃｂｅｅＰ,減損損失の計上及び2027年４月期連結業績予想の修正に関するお知らせ,forecast_revision,False,,,,,,https://www.release.tdnet.info/inbs/140120261214596345.pdf,,東,2026-12-14T17:00
+140120261214596190,2026-12-14T17:00,7095,ＭａｃｂｅｅＰ,2027年４月期第２四半期（中間期）決算短信〔ＩＦＲＳ〕(連結),earnings_report,False,,,,,,https://www.release.tdnet.info/inbs/140120261214596190.pdf,https://www.release.tdnet.info/inbs/081220261214596190.zip,東,2026-12-14T17:00
 140120261214596177,2026-12-14T16:30,500A,ＴＯブックス,2027年４月期 第２四半期決算説明資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261214596177.pdf,,東,2026-12-14T16:30
 140120261214596069,2026-12-14T16:15,3475,グッドコムアセット,2026年10月期　決算説明,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261214596069.pdf,,東福,2026-12-14T16:15
 140120261214596219,2026-12-14T16:00,8917,ファースト住建,令和８年10月期　決算短信〔日本基準〕（連結）,earnings_report,False,,,,,,https://www.release.tdnet.info/inbs/140120261214596219.pdf,https://www.release.tdnet.info/inbs/081220261214596219.zip,東,2026-12-14T16:00
