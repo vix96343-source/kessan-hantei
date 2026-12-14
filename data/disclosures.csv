@@ -1,4 +1,7 @@
 disclosure_id,disclosed_at,code,name,title,kind,is_correction,direction,metric,change_pct,period,xbrl_changes,pdf_url,xbrl_url,exchange,fetched_at
+140120261210594697,2026-12-14T15:35,3974,ＳＣＡＴ,個別業績の前期実績値との差異に関するお知らせ,actual_vs_forecast,False,,,,,,https://www.release.tdnet.info/inbs/140120261210594697.pdf,,東名,2026-12-14T15:35
+140120261210594691,2026-12-14T15:35,3974,ＳＣＡＴ,2026年10月期　決算補足資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261210594691.pdf,,東名,2026-12-14T15:35
+140120261210594685,2026-12-14T15:35,3974,ＳＣＡＴ,2026年10月期　決算短信〔日本基準〕（連結）,earnings_report,False,,,,,,https://www.release.tdnet.info/inbs/140120261210594685.pdf,https://www.release.tdnet.info/inbs/081220261210594685.zip,東名,2026-12-14T15:35
 140120261214596260,2026-12-14T15:30,660A,Ｇ－レセプショニスト,2026年10月期決算説明資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261214596260.pdf,,東,2026-12-14T15:30
 140120261214596139,2026-12-14T15:30,2978,Ｇ－ツクルバ,2027年７月期第１四半期 決算説明資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261214596139.pdf,,東,2026-12-14T15:30
 140120261214596124,2026-12-14T15:30,9166,Ｇ－ＧＥＮＤＡ,2027年１月期 第３四半期決算短信〔日本基準〕（連結）,earnings_report,False,,,,,,https://www.release.tdnet.info/inbs/140120261214596124.pdf,https://www.release.tdnet.info/inbs/081220261214596124.zip,東,2026-12-14T15:30
