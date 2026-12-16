@@ -1,4 +1,5 @@
 disclosure_id,disclosed_at,code,name,title,kind,is_correction,direction,metric,change_pct,period,xbrl_changes,pdf_url,xbrl_url,exchange,fetched_at
+140120261217598072,2026-12-17T08:40,153A,Ｇ－カウリス,2026年12月期 配当予想の修正（増配）に関するお知らせ,dividend_revision,False,up,,,,,https://www.release.tdnet.info/inbs/140120261217598072.pdf,https://www.release.tdnet.info/inbs/091220261217598072.zip,東,2026-12-17T08:40
 140120261216598024,2026-12-16T19:30,6659,メディアリンクス,2027年3月期　第2四半期（中間期）決算説明会資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261216598024.pdf,,東,2026-12-16T19:30
 140120261216598020,2026-12-16T19:30,6659,メディアリンクス,2027年３月期　第２四半期（中間期）決算短信〔日本基準〕（連結）,earnings_report,False,,,,,,https://www.release.tdnet.info/inbs/140120261216598020.pdf,https://www.release.tdnet.info/inbs/081220261216598020.zip,東,2026-12-16T19:30
 140120261216597881,2026-12-16T17:20,6594,ニデック,2027年3月期・半期決算説明,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261216597881.pdf,,東,2026-12-16T17:20
