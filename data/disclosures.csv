@@ -1,4 +1,7 @@
 disclosure_id,disclosed_at,code,name,title,kind,is_correction,direction,metric,change_pct,period,xbrl_changes,pdf_url,xbrl_url,exchange,fetched_at
+140120261216597748,2026-12-16T15:40,6594,ニデック,2027年3月期 第2四半期（中間期）決算短信〔ＩＦＲＳ〕（連結）,earnings_report,False,,,,,,https://www.release.tdnet.info/inbs/140120261216597748.pdf,https://www.release.tdnet.info/inbs/081220261216597748.zip,東,2026-12-16T15:40
+140120261216597740,2026-12-16T15:40,6594,ニデック,2027年3月期 第1四半期決算短信〔ＩＦＲＳ〕（連結）,earnings_report,False,,,,,,https://www.release.tdnet.info/inbs/140120261216597740.pdf,https://www.release.tdnet.info/inbs/081220261216597740.zip,東,2026-12-16T15:40
+140120261216597499,2026-12-16T15:40,6594,ニデック,2027年３月期第２四半期連結業績予想と実績との差異及び通期連結業績予想の修正に関するお知らせ,forecast_revision,False,,,,,,https://www.release.tdnet.info/inbs/140120261216597499.pdf,,東,2026-12-16T15:40
 140120261215596635,2026-12-16T15:30,143A,Ｇ－イシン,株主還元方針（DOE）の策定、配当予想の修正（初配当・記念配当）及び株主優待制度の導入に関する補足説明資料,dividend_revision,False,,,,,,https://www.release.tdnet.info/inbs/140120261215596635.pdf,,東,2026-12-16T15:30
 140120261215596621,2026-12-16T15:30,143A,Ｇ－イシン,株主還元方針（DOE）の策定、配当予想の修正（初配当・記念配当）及び株主優待制度の導入に関するお知らせ,dividend_revision,False,,,,,,https://www.release.tdnet.info/inbs/140120261215596621.pdf,https://www.release.tdnet.info/inbs/091220261215596621.zip,東,2026-12-16T15:30
 140120261216597579,2026-12-16T13:00,3248,アールエイジ,2026年10月期　決算説明会資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261216597579.pdf,,東,2026-12-16T13:00
