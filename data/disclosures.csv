@@ -1,4 +1,5 @@
 disclosure_id,disclosed_at,code,name,title,kind,is_correction,direction,metric,change_pct,period,xbrl_changes,pdf_url,xbrl_url,exchange,fetched_at
+140120261216597579,2026-12-16T13:00,3248,アールエイジ,2026年10月期　決算説明会資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261216597579.pdf,,東,2026-12-16T13:00
 140120261216597470,2026-12-16T12:00,9425,ＲｅＹｕｕＪａｐａｎ,2026年10月期 通期決算説明資料,earnings_presentation,False,,,,,,https://www.release.tdnet.info/inbs/140120261216597470.pdf,,東,2026-12-16T12:00
 140120261215597298,2026-12-16T12:00,624A,かがやきＨＤ,2027年６月期配当予想の修正に関するお知らせ,dividend_revision,False,,,,,,https://www.release.tdnet.info/inbs/140120261215597298.pdf,,名,2026-12-16T12:00
 140120261215597301,2026-12-15T19:30,4847,ＩＷＩ,2027年６月期配当予想の修正（無配）に関するお知らせ,dividend_revision,False,down,,,,,https://www.release.tdnet.info/inbs/140120261215597301.pdf,https://www.release.tdnet.info/inbs/091220261215597301.zip,東,2026-12-15T19:30
